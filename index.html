@@ -1,85 +1,289 @@
 <!doctype html>
 <html lang="fa" dir="rtl">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#d71920">
-<title>مرد ابزار | فروشگاه تخصصی ابزارآلات</title>
-<style>
-@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap');
-:root{--red:#d71920;--ink:#20242b;--muted:#737b86;--line:#e8ebef;--bg:#f5f6f8;--card:#fff}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Vazirmatn,Tahoma,sans-serif}
-a{color:inherit;text-decoration:none}.top{background:#171a20;color:#fff;padding:9px 5%;font-size:12px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
-.head{max-width:1250px;margin:auto;padding:17px 20px;display:flex;align-items:center;gap:24px}
-.logo{font-size:25px;font-weight:900;white-space:nowrap}.logo b{color:var(--red)}
-.search{flex:1;display:flex;background:#f1f2f4;border-radius:12px;padding:5px;gap:5px}.search input{border:0;background:transparent;outline:0;padding:10px;width:100%;font:inherit}
-.search button,.call{border:0;background:var(--red);color:#fff;border-radius:9px;padding:10px 18px;font:inherit;font-weight:700;cursor:pointer}
-.call{white-space:nowrap}.nav{max-width:1250px;margin:auto;padding:0 20px 12px;display:flex;gap:8px;overflow:auto}
-.nav button,.filters button{border:1px solid var(--line);background:#fff;border-radius:30px;padding:8px 14px;white-space:nowrap;font:inherit;cursor:pointer}
-.nav button.active,.filters button.active{background:#fff0f0;border-color:#ffc8ca;color:var(--red);font-weight:700}
-main{max-width:1250px;margin:24px auto;padding:0 20px}
-.hero{background:linear-gradient(115deg,#171a20,#333943);color:#fff;border-radius:18px;padding:30px;display:flex;align-items:center;justify-content:space-between;gap:20px;overflow:hidden}
-.hero h1{font-size:clamp(24px,4vw,38px);margin:0 0 8px}.hero p{margin:0;color:#d5d9df;line-height:2}.hero .mark{font-size:76px;opacity:.95}
-.toolbar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin:22px 0 12px}.toolbar h2{margin:0;font-size:20px}.filters{display:flex;gap:7px;overflow:auto;padding-bottom:5px}
-.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
-.product{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:13px;min-width:0;transition:.18s}
-.product:hover{transform:translateY(-2px);box-shadow:0 8px 24px #17203312}
-.photo{height:150px;border-radius:10px;background:linear-gradient(145deg,#f7f8fa,#eceff3);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
-.photo .tool{font-size:54px;filter:grayscale(.25)}
-.photo img{width:100%;height:100%;object-fit:contain;padding:7px;display:block;background:#fff}
-.brand{font-size:11px;color:var(--red);font-weight:800;margin-top:12px}.product h3{font-size:14px;line-height:1.8;margin:3px 0 4px;min-height:50px}
-.model{font-size:12px;color:var(--muted)}.spec{font-size:11px;color:#59616c;background:#f7f8fa;padding:7px 9px;border-radius:8px;margin:10px 0;min-height:34px}
-.card-actions{display:flex;gap:7px}.card-actions a{font-size:11px;padding:8px 9px;border-radius:8px;text-align:center;flex:1;font-weight:700}
-.details{background:#f0f1f3;color:#303640}.source{background:#fff0f0;color:var(--red)}
-.empty{grid-column:1/-1;text-align:center;background:#fff;border:1px solid var(--line);padding:40px;border-radius:14px;color:var(--muted)}
-footer{background:#171a20;color:#fff;margin-top:40px;padding:30px 20px}.foot{max-width:1250px;margin:auto;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.foot p{color:#c4c9d0;font-size:13px;line-height:2}
-@media(max-width:900px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.head{gap:12px}.logo{font-size:20px}}
-@media(max-width:650px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.head{flex-wrap:wrap}.logo{width:100%}.search{order:2;flex-basis:100%}.call{margin-right:auto}.hero{padding:22px}.hero .mark{font-size:48px}.product{padding:9px}.photo{height:120px}.photo .tool{font-size:43px}.product h3{font-size:12px}.card-actions a{font-size:10px;padding:7px 4px}}
-</style></head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#c90024">
+  <meta name="description" content="ابزار مردانی؛ فروشگاه تخصصی ابزارآلات برقی، دستی، صنعتی و باغبانی. استعلام قیمت و موجودی از طریق تماس تلفنی.">
+  <title>ابزار مردانی | فروشگاه تخصصی ابزارآلات</title>
+  <style>
+    :root{--red:#c90024;--red-dark:#a9001d;--ink:#252525;--muted:#777;--line:#e9e9e9;--bg:#f4f5f7;--white:#fff;--green:#14804a;--shadow:0 6px 24px rgba(20,20,20,.07)}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:var(--ink);font-family:Tahoma,"Segoe UI",sans-serif;line-height:1.75}
+    a{color:inherit;text-decoration:none}
+    button,input{font:inherit}
+    button{cursor:pointer}
+    .topline{background:#242424;color:#fff;text-align:center;padding:7px 12px;font-size:12px}
+    .topline a{color:#fff;font-weight:700;direction:ltr;display:inline-block}
+    .header{position:sticky;top:0;z-index:20;background:#fff;box-shadow:0 2px 12px rgba(0,0,0,.06)}
+    .header-main{max-width:1280px;margin:auto;padding:13px 18px;display:grid;grid-template-columns:220px minmax(180px,1fr) 150px;gap:18px;align-items:center}
+    .brand{display:flex;align-items:center;gap:10px;min-width:0}
+    .brand-mark{width:44px;height:44px;border-radius:13px;background:var(--red);color:#fff;display:grid;place-items:center;font-size:24px;flex:none}
+    .brand-name{font-weight:900;font-size:22px;white-space:nowrap}
+    .brand-sub{font-size:11px;color:var(--muted);margin-top:-4px}
+    .search-wrap{position:relative}
+    .search-wrap input{width:100%;height:46px;border:1px solid #e6e6e6;border-radius:12px;background:#f5f6f8;padding:0 44px 0 14px;outline:none;transition:.2s}
+    .search-wrap input:focus{border-color:#d94a61;background:#fff;box-shadow:0 0 0 3px rgba(201,0,36,.08)}
+    .search-icon{position:absolute;right:14px;top:10px;font-size:20px;color:#888}
+    .call-btn{height:44px;border-radius:11px;background:var(--red);color:#fff;display:flex;align-items:center;justify-content:center;gap:7px;font-size:13px;font-weight:800;transition:.2s}
+    .call-btn:hover{background:var(--red-dark);transform:translateY(-1px)}
+    .nav{border-top:1px solid #f1f1f1}
+    .nav-inner{max-width:1280px;margin:auto;padding:0 18px;display:flex;gap:8px;overflow:auto;scrollbar-width:none}
+    .nav-inner::-webkit-scrollbar{display:none}
+    .nav button{white-space:nowrap;border:0;background:transparent;padding:10px 13px;color:#555;font-size:13px;border-bottom:2px solid transparent}
+    .nav button.active,.nav button:hover{color:var(--red);border-bottom-color:var(--red)}
+    .container{max-width:1280px;margin:22px auto;padding:0 18px}
+    .hero{border-radius:18px;overflow:hidden;background:linear-gradient(115deg,#242424 0%,#3b2027 55%,#a9001d 100%);color:#fff;min-height:208px;display:flex;align-items:center;justify-content:space-between;padding:27px 34px;position:relative;box-shadow:var(--shadow)}
+    .hero:after{content:"🛠️";font-size:100px;opacity:.16;position:absolute;left:45px;bottom:2px;transform:rotate(-14deg)}
+    .hero-content{position:relative;z-index:1;max-width:650px}
+    .hero-kicker{font-size:12px;color:#ffd9df;margin-bottom:6px}
+    .hero h1{font-size:30px;line-height:1.5;margin:0 0 7px;font-weight:900}
+    .hero p{margin:0;color:#f5e9ec;font-size:14px}
+    .hero .hero-call{display:inline-flex;margin-top:18px;border-radius:10px;background:#fff;color:var(--red);padding:9px 16px;font-weight:800;font-size:13px}
+    .hero-side{position:relative;z-index:1;text-align:center;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);padding:16px 21px;border-radius:15px;min-width:180px}
+    .hero-side strong{display:block;font-size:20px;direction:ltr}
+    .hero-side span{font-size:11px;color:#f9dfe4}
+    .section-head{display:flex;align-items:end;justify-content:space-between;gap:12px;margin:25px 0 12px}
+    .section-head h2{margin:0;font-size:20px;font-weight:900}
+    .section-head p{margin:2px 0 0;color:var(--muted);font-size:12px}
+    .count{font-size:12px;color:#666;background:#fff;border:1px solid var(--line);border-radius:20px;padding:5px 11px;white-space:nowrap}
+    .filters{display:flex;gap:8px;overflow:auto;padding:2px 0 12px;scrollbar-width:none}
+    .filters::-webkit-scrollbar{display:none}
+    .chip{flex:none;padding:7px 13px;border:1px solid #e7e7e7;border-radius:25px;background:#fff;color:#555;font-size:12px}
+    .chip.active,.chip:hover{background:#fff0f2;border-color:#f1bdc7;color:var(--red)}
+    .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px}
+    .card{min-width:0;background:#fff;border:1px solid #eee;border-radius:14px;padding:12px;display:flex;flex-direction:column;transition:transform .18s,box-shadow .18s;cursor:pointer;min-height:300px}
+    .card:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:#f0d1d7}
+    .photo{height:165px;border-radius:10px;background:#fff;display:grid;place-items:center;overflow:hidden;position:relative;margin-bottom:10px}
+    .photo img{width:100%;height:100%;object-fit:contain;display:block}
+    .photo-fallback{display:none;color:#b5b5b5;text-align:center;font-size:36px}
+    .photo-fallback small{display:block;font-size:10px;margin-top:3px;color:#999}
+    .brand-tag{align-self:flex-start;border-radius:6px;background:#f5f5f5;color:#666;padding:2px 7px;font-size:10px;margin-bottom:6px}
+    .product-name{font-weight:800;font-size:13px;line-height:1.8;min-height:47px;margin:0 0 5px}
+    .model{font-size:11px;color:#888;margin-bottom:5px}
+    .specs{font-size:11px;color:#666;line-height:1.8;min-height:38px;margin-bottom:10px}
+    .card-bottom{margin-top:auto;border-top:1px solid #f0f0f0;padding-top:9px;display:flex;align-items:center;justify-content:space-between;gap:5px}
+    .price-note{font-size:10px;color:#555}
+    .details-btn{border:0;border-radius:8px;background:#fff0f2;color:var(--red);padding:6px 9px;font-size:11px;font-weight:800}
+    .loading{text-align:center;color:#777;font-size:12px;padding:18px;display:none}
+    .empty{background:#fff;border:1px dashed #ddd;border-radius:14px;text-align:center;padding:35px 15px;color:#777}
+    .empty b{display:block;color:#444;margin-bottom:5px}
+    .footer{background:#242424;color:#eee;margin-top:40px;padding:28px 18px}
+    .footer-inner{max-width:1280px;margin:auto;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+    .footer h3{margin:0 0 4px;font-size:18px}
+    .footer p{margin:0;color:#bbb;font-size:12px}
+    .footer a{color:#fff;direction:ltr;display:inline-block;font-weight:800}
+    .copyright{text-align:center;border-top:1px solid #414141;margin-top:20px;padding-top:13px;color:#aaa;font-size:10px}
+    .modal{position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:40;display:none;align-items:center;justify-content:center;padding:16px}
+    .modal.open{display:flex}
+    .modal-box{background:#fff;border-radius:18px;max-width:650px;width:100%;max-height:90vh;overflow:auto;position:relative;padding:20px}
+    .modal-close{position:absolute;left:14px;top:12px;border:0;background:#f2f2f2;width:34px;height:34px;border-radius:50%;font-size:20px}
+    .modal-content{display:grid;grid-template-columns:220px 1fr;gap:20px;padding-top:18px}
+    .modal-image{height:220px;border:1px solid #eee;border-radius:12px;display:grid;place-items:center;overflow:hidden}
+    .modal-image img{max-width:100%;max-height:100%;object-fit:contain}
+    .modal-title{font-size:18px;margin:0 0 8px}
+    .modal-text{font-size:12px;color:#666;line-height:2}
+    .modal-call{display:inline-flex;background:var(--red);color:#fff;padding:9px 13px;border-radius:9px;font-size:12px;font-weight:800;margin-top:10px}
+    @media(max-width:900px){.header-main{grid-template-columns:190px 1fr 130px;gap:10px}.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.hero-side{min-width:145px}}
+    @media(max-width:620px){.topline{font-size:11px}.header-main{grid-template-columns:1fr auto;gap:9px;padding:10px 12px}.brand{grid-column:1;grid-row:1}.brand-mark{width:39px;height:39px}.brand-name{font-size:19px}.search-wrap{grid-column:1 / -1;grid-row:2}.call-btn{grid-column:2;grid-row:1;width:112px;font-size:11px}.nav-inner{padding:0 10px}.container{padding:0 10px;margin:13px auto}.hero{padding:22px 18px;min-height:205px}.hero h1{font-size:23px}.hero p{font-size:12px;max-width:280px}.hero:after{font-size:72px;left:12px}.hero-side{display:none}.section-head{margin-top:20px}.section-head h2{font-size:17px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.card{padding:8px;min-height:275px}.photo{height:130px}.product-name{font-size:12px;min-height:45px}.specs{font-size:10px}.price-note{font-size:9px}.details-btn{font-size:10px;padding:5px 7px}.modal-content{grid-template-columns:1fr}.modal-image{height:190px}.footer-inner{display:block}.footer-inner>div+div{margin-top:15px}}
+  </style>
+</head>
 <body>
-<div class="top"><span>فروشگاه تخصصی ابزارآلات مرد ابزار</span><span>مشاوره و ثبت سفارش تلفنی: 09128325010</span></div>
-<header><div class="head">
-<a class="logo" href="#"><b>مرد</b> ابزار</a>
-<div class="search"><input id="q" placeholder="جست‌وجوی نام ابزار، برند یا کد مدل..." autocomplete="off"><button onclick="render()">جست‌وجو</button></div>
-<a class="call" href="tel:09128325010">تماس با ما</a>
-</div><nav class="nav" id="brands">
-<button class="active" data-brand="همه" onclick="setBrand(this)">همه برندها</button>
-<button data-brand="رونیکس" onclick="setBrand(this)">رونیکس</button>
-<button data-brand="آروا" onclick="setBrand(this)">آروا</button>
-<button data-brand="ایران پتک" onclick="setBrand(this)">ایران پتک</button>
-</nav></header>
-<main>
-<section class="hero"><div><h1>ابزار درست، انتخاب مطمئن</h1><p>کاتالوگ ابزارآلات برقی، دستی، صنعتی و باغبانی<br>برای دریافت قیمت و موجودی با ما تماس بگیرید.</p></div><div class="mark">🛠️</div></section>
-<div class="toolbar"><h2>محصولات مرد ابزار</h2><div class="filters" id="cats">
-<button class="active" data-cat="همه" onclick="setCat(this)">همه دسته‌ها</button>
-<button data-cat="ابزار برقی" onclick="setCat(this)">ابزار برقی</button>
-<button data-cat="ابزار دستی" onclick="setCat(this)">ابزار دستی</button>
-<button data-cat="باغبانی" onclick="setCat(this)">باغبانی</button>
-<button data-cat="جوشکاری" onclick="setCat(this)">جوشکاری</button>
-<button data-cat="تأسیسات" onclick="setCat(this)">تأسیسات</button>
-<button data-cat="لوازم جانبی" onclick="setCat(this)">لوازم جانبی</button>
-<button data-cat="نگهداری ابزار" onclick="setCat(this)">نگهداری ابزار</button>
-</div></div>
-<div class="grid" id="grid"></div>
-</main>
-<footer><div class="foot"><div><div class="logo"><b>مرد</b> ابزار</div><p>فروشگاه تخصصی ابزارآلات<br>قیمت و موجودی از طریق تماس تلفنی استعلام می‌شود.</p></div><div><b>ارتباط با فروشگاه</b><p>تلفن: <a href="tel:09128325010">09128325010</a><br>تمام حقوق برای مرد ابزار محفوظ است.</p></div></div></footer>
-<script src="products.js"></script>
-<script>
+  <div class="topline">مشاوره و ثبت سفارش تلفنی: <a href="tel:09128325010">09128325010</a></div>
+  <header class="header">
+    <div class="header-main">
+      <a class="brand" href="#top" aria-label="ابزار مردانی">
+        <span class="brand-mark">🛠️</span>
+        <span><span class="brand-name">ابزار مردانی</span><span class="brand-sub">فروشگاه تخصصی ابزارآلات</span></span>
+      </a>
+      <label class="search-wrap">
+        <span class="search-icon">⌕</span>
+        <input id="searchInput" type="search" placeholder="جست‌وجوی نام ابزار، مدل یا برند…" autocomplete="off">
+      </label>
+      <a class="call-btn" href="tel:09128325010">☎ تماس با ما</a>
+    </div>
+    <nav class="nav"><div class="nav-inner" id="brandNav">
+      <button class="active" data-brand="all">همه برندها</button>
+      <button data-brand="رونیکس">رونیکس</button>
+      <button data-brand="نووا">نووا</button>
+      <button data-brand="آروا">آروا</button>
+      <button data-brand="ایران پتک">ایران پتک</button>
+    </div></nav>
+  </header>
 
+  <main class="container" id="top">
+    <section class="hero">
+      <div class="hero-content">
+        <div class="hero-kicker">انتخاب مطمئن برای کارگاه و پروژه</div>
+        <h1>ابزار درست، انتخاب مطمئن</h1>
+        <p>کاتالوگ ابزارآلات برقی، دستی، صنعتی و باغبانی؛ برای دریافت قیمت و موجودی با ما تماس بگیرید.</p>
+        <a class="hero-call" href="tel:09128325010">استعلام تلفنی قیمت و موجودی</a>
+      </div>
+      <div class="hero-side"><strong>09128325010</strong><span>مشاوره و ثبت سفارش تلفنی</span></div>
+    </section>
 
-let brand='همه', cat='همه';
-function fa(n){return new Intl.NumberFormat('fa-IR').format(n)}
-function setBrand(btn){brand=btn.dataset.brand;document.querySelectorAll('#brands button').forEach(x=>x.classList.toggle('active',x===btn));render()}
-function setCat(btn){cat=btn.dataset.cat;document.querySelectorAll('#cats button').forEach(x=>x.classList.toggle('active',x===btn));render()}
-function render(){
- const q=document.getElementById('q').value.trim().toLowerCase();
- const found=products.filter(p=>p.image && /^https?:\/\//i.test(p.image) && (brand==='همه'||p.brand===brand)&&(cat==='همه'||p.category===cat)&&(!q||[p.brand,p.model,p.name,p.category,p.specs].join(' ').toLowerCase().includes(q)));
- document.getElementById('grid').innerHTML=found.length?found.map(p=>`
- <article class="product"><div class="photo"><img src="${p.image}" alt="${p.brand} ${p.name} مدل ${p.model}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('.product').remove()"></div>
- <div class="brand">${p.brand}</div><h3>${p.name}</h3><div class="model">کد مدل: ${p.model}</div>
- <div class="spec">${p.specs||p.category}</div>
- <div class="card-actions"><a class="details" href="tel:09128325010">استعلام قیمت</a></div></article>`).join(''):'<div class="empty">محصولی با عکس قابل‌نمایش پیدا نشد.</div>';
-}
-document.getElementById('q').addEventListener('input',render);
-render();
-</script></body></html>
+    <section aria-labelledby="productsHeading">
+      <div class="section-head">
+        <div><h2 id="productsHeading">محصولات ابزار مردانی</h2><p>برای دیدن محصولات بیشتر به پایین صفحه اسکرول کنید.</p></div>
+        <span class="count" id="countLabel">در حال بارگذاری…</span>
+      </div>
+      <div class="filters" id="categoryFilters">
+        <button class="chip active" data-category="all">همه دسته‌ها</button>
+      </div>
+      <div class="grid" id="productGrid" aria-live="polite"></div>
+      <div class="empty" id="emptyState" hidden><b>محصولی پیدا نشد</b><span>عبارت جست‌وجو یا فیلتر انتخابی را تغییر دهید.</span></div>
+      <div class="loading" id="loadingState">در حال نمایش محصولات بیشتر…</div>
+      <div id="scrollSentinel" aria-hidden="true" style="height:1px"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div><h3>ابزار مردانی</h3><p>فروشگاه تخصصی ابزارآلات</p><p>قیمت و موجودی از طریق تماس تلفنی استعلام می‌شود.</p></div>
+      <div><strong>ارتباط با فروشگاه</strong><p>تلفن: <a href="tel:09128325010">09128325010</a></p></div>
+    </div>
+    <div class="copyright">تمام حقوق برای ابزار مردانی محفوظ است.</div>
+  </footer>
+
+  <div class="modal" id="productModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-box"><button class="modal-close" id="modalClose" aria-label="بستن">×</button><div class="modal-content" id="modalContent"></div></div>
+  </div>
+
+  <!-- هر دو فایل محصولات باید کنار index.html باشند؛ فایل قبلی محصولات دست‌نخورده می‌ماند. -->
+  <script src="products.js"></script>
+  <script src="additionalProducts.js"></script>
+  <script>
+    (() => {
+      'use strict';
+      const PHONE = '09128325010';
+      const PAGE_SIZE = 24; // چهار ستون × شش ردیف در نمایشگر دسکتاپ
+      const base = (typeof products !== 'undefined' && Array.isArray(products)) ? products : [];
+      const extra = (typeof additionalProducts !== 'undefined' && Array.isArray(additionalProducts)) ? additionalProducts : [];
+      // اقلام مربوط به سلاح و چاقو در کاتالوگ نمایش داده نمی‌شوند.
+      const restrictedItem = /چاقو|کاتر|تبر|شمشیر|سلاح|تفنگ|اسلحه|اسپری\s*فلفل|\bknife(s)?\b|\baxe(s)?\b|\bsword(s)?\b|\bweapon(s)?\b|\bfirearm(s)?\b|\bmachete(s)?\b|\bdagger(s)?\b|\bpepper\s*spray\b/i;
+      const normalise = value => String(value ?? '').trim().toLocaleLowerCase('fa').replace(/[\s_-]+/g, '');
+      const normaliseBrand = value => /رونیکس|ronix/i.test(String(value ?? '')) ? 'ronix' : normalise(value);
+      const seenProducts = new Set();
+      const allProducts = [...base, ...extra].filter(p => {
+        if (!p || !(p.name || p.model)) return false;
+        if (restrictedItem.test([p.name,p.model,p.category,p.specs].join(' '))) return false;
+        const modelKey = normalise(p.model || p.name);
+        const key = `${normaliseBrand(p.brand)}::${modelKey}`;
+        if (seenProducts.has(key)) return false;
+        seenProducts.add(key);
+        return true;
+      });
+      const grid = document.getElementById('productGrid');
+      const searchInput = document.getElementById('searchInput');
+      const categoryFilters = document.getElementById('categoryFilters');
+      const countLabel = document.getElementById('countLabel');
+      const emptyState = document.getElementById('emptyState');
+      const loadingState = document.getElementById('loadingState');
+      const sentinel = document.getElementById('scrollSentinel');
+      const modal = document.getElementById('productModal');
+      const modalContent = document.getElementById('modalContent');
+      let activeBrand = 'all';
+      let activeCategory = 'all';
+      let visibleCount = 0;
+      let filteredProducts = [...allProducts];
+
+      const esc = value => String(value ?? '').replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+      const safeImage = value => {
+        try { const u = new URL(String(value || ''), location.href); return ['http:','https:'].includes(u.protocol) ? u.href : ''; }
+        catch { return ''; }
+      };
+      const categories = [...new Set(allProducts.map(p => p.category).filter(Boolean))].sort((a,b) => a.localeCompare(b,'fa'));
+      categories.forEach(category => {
+        const button = document.createElement('button');
+        button.className = 'chip'; button.dataset.category = category; button.textContent = category;
+        categoryFilters.appendChild(button);
+      });
+
+      function applyFilters() {
+        const term = searchInput.value.trim().toLocaleLowerCase('fa');
+        filteredProducts = allProducts.filter(p => {
+          const brandOk = activeBrand === 'all' || p.brand === activeBrand;
+          const categoryOk = activeCategory === 'all' || p.category === activeCategory;
+          const haystack = [p.name,p.model,p.brand,p.category,p.specs].join(' ').toLocaleLowerCase('fa');
+          return brandOk && categoryOk && (!term || haystack.includes(term));
+        });
+        visibleCount = 0; grid.innerHTML = '';
+        emptyState.hidden = filteredProducts.length !== 0;
+        countLabel.textContent = `${filteredProducts.length.toLocaleString('fa-IR')} محصول`;
+        loadMore();
+      }
+
+      function cardFor(p, index) {
+        const card = document.createElement('article');
+        card.className = 'card'; card.tabIndex = 0; card.setAttribute('role','button');
+        card.setAttribute('aria-label', `${p.name || 'محصول'} ${p.model || ''}`);
+        const image = safeImage(p.image);
+        card.innerHTML = `
+          <div class="photo">
+            ${image ? `<img src="${esc(image)}" alt="${esc(p.name || 'تصویر محصول')}" loading="lazy" referrerpolicy="no-referrer">` : ''}
+            <div class="photo-fallback" style="${image ? '' : 'display:block'}">🛠️<small>تصویر ثبت نشده</small></div>
+          </div>
+          <span class="brand-tag">${esc(p.brand || 'سایر برندها')}</span>
+          <h3 class="product-name">${esc(p.name || 'نام محصول')}</h3>
+          <div class="model">${p.model ? `مدل: ${esc(p.model)}` : '&nbsp;'}</div>
+          <div class="specs">${esc(p.specs || p.category || 'برای اطلاعات بیشتر تماس بگیرید')}</div>
+          <div class="card-bottom"><span class="price-note">استعلام قیمت و موجودی</span><button class="details-btn" type="button">مشاهده</button></div>`;
+        const img = card.querySelector('img');
+        if (img) img.addEventListener('error', () => { img.remove(); card.querySelector('.photo-fallback').style.display = 'block'; }, {once:true});
+        card.addEventListener('click', () => openProduct(p));
+        card.addEventListener('keydown', e => { if(e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openProduct(p); } });
+        return card;
+      }
+
+      function loadMore() {
+        if (visibleCount >= filteredProducts.length) return;
+        const next = filteredProducts.slice(visibleCount, visibleCount + PAGE_SIZE);
+        const fragment = document.createDocumentFragment();
+        next.forEach((p,i) => fragment.appendChild(cardFor(p, visibleCount + i)));
+        grid.appendChild(fragment);
+        visibleCount += next.length;
+        loadingState.style.display = visibleCount < filteredProducts.length ? 'block' : 'none';
+      }
+
+      function openProduct(p) {
+        const image = safeImage(p.image);
+        modalContent.innerHTML = `
+          <div class="modal-image">${image ? `<img src="${esc(image)}" alt="${esc(p.name || 'تصویر محصول')}" referrerpolicy="no-referrer">` : '<span style="font-size:42px">🛠️</span>'}</div>
+          <div><span class="brand-tag">${esc(p.brand || 'سایر برندها')}</span><h2 class="modal-title" id="modalTitle">${esc(p.name || 'نام محصول')}</h2>
+          <div class="modal-text">${p.model ? `<b>مدل:</b> ${esc(p.model)}<br>` : ''}${p.category ? `<b>دسته‌بندی:</b> ${esc(p.category)}<br>` : ''}${p.specs ? `<b>مشخصات:</b> ${esc(p.specs)}<br>` : ''}<b>قیمت و موجودی:</b> تماس تلفنی</div>
+          <a class="modal-call" href="tel:${PHONE}">تماس برای استعلام قیمت</a>${p.source ? `<p class="modal-text"><a href="${esc(safeImage(p.source) || '#')}" target="_blank" rel="noopener">مشاهده منبع محصول</a></p>` : ''}</div>`;
+        modal.classList.add('open'); document.body.style.overflow = 'hidden';
+      }
+      function closeModal(){ modal.classList.remove('open'); document.body.style.overflow = ''; }
+      document.getElementById('modalClose').addEventListener('click',closeModal);
+      modal.addEventListener('click',e => { if(e.target === modal) closeModal(); });
+      document.addEventListener('keydown',e => { if(e.key === 'Escape') closeModal(); });
+      searchInput.addEventListener('input',applyFilters);
+      document.getElementById('brandNav').addEventListener('click', e => {
+        const btn = e.target.closest('button[data-brand]'); if(!btn) return;
+        activeBrand = btn.dataset.brand;
+        document.querySelectorAll('#brandNav button').forEach(b => b.classList.toggle('active', b === btn));
+        applyFilters();
+      });
+      categoryFilters.addEventListener('click', e => {
+        const btn = e.target.closest('button[data-category]'); if(!btn) return;
+        activeCategory = btn.dataset.category;
+        categoryFilters.querySelectorAll('button').forEach(b => b.classList.toggle('active', b === btn));
+        applyFilters();
+      });
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(entries => { if(entries.some(entry => entry.isIntersecting)) loadMore(); }, {rootMargin:'500px'});
+        observer.observe(sentinel);
+      } else {
+        window.addEventListener('scroll', () => { if(window.innerHeight + window.scrollY >= document.body.offsetHeight - 500) loadMore(); }, {passive:true});
+      }
+      if (!allProducts.length) {
+        countLabel.textContent = 'فایل محصولات پیدا نشد';
+        emptyState.hidden = false;
+        emptyState.innerHTML = '<b>فایل products.js بارگذاری نشد</b><span>فایل products.js را کنار index.html قرار بده و مطمئن شو نام فایل دقیقاً همین است.</span>';
+      } else applyFilters();
+    })();
+  </script>
+</body>
+</html>
