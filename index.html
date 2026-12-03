@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#c90024">
+<meta name="description" content="ابزار مردانی؛ فروشگاه تخصصی ابزارآلات برقی، دستی، صنعتی و باغبانی.">
+<title>ابزار مردانی | فروشگاه تخصصی ابزارآلات</title>
+<style>
+:root{--red:#ef4056;--red2:#c90024;--ink:#252525;--muted:#777;--line:#e9e9e9;--bg:#f1f2f4;--surface:#fff;--soft:#f7f7f8;--shadow:0 6px 24px rgba(20,20,20,.07)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Tahoma,"Segoe UI",sans-serif;line-height:1.75}
+a{color:inherit;text-decoration:none}button,input{font:inherit}
+.topline{background:#292d32;color:#fff;text-align:center;padding:6px 12px;font-size:12px}
+.topline a{color:#fff;font-weight:800;direction:ltr;display:inline-block}
+.header{position:sticky;top:0;z-index:20;background:#fff;box-shadow:0 2px 12px #0001}
+.header-main{max-width:1450px;margin:auto;padding:12px 18px;display:grid;grid-template-columns:230px minmax(160px,1fr) auto;gap:14px;align-items:center}
+.brand{display:flex;align-items:center;gap:10px;min-width:0}
+.brand-mark{width:44px;height:44px;border-radius:13px;background:var(--red2);color:#fff;display:grid;place-items:center;font-size:24px;flex:none}
+.brand-name{font-weight:900;font-size:22px;white-space:nowrap}.brand-sub{display:block;font-size:11px;color:var(--muted);margin-top:-4px}
+.search-wrap{position:relative}.search-wrap input{width:100%;height:44px;border:1px solid var(--line);border-radius:12px;background:#f4f5f7;color:var(--ink);padding:0 42px 0 12px;outline:none}
+.search-wrap input:focus{border-color:var(--red);box-shadow:0 0 0 3px #ef405622}
+.search-icon{position:absolute;right:13px;top:6px;font-size:20px;color:var(--muted)}
+.call-btn{height:42px;border-radius:11px;background:var(--red2);color:#fff;display:flex;align-items:center;justify-content:center;gap:6px;padding:0 16px;font-size:12px;font-weight:800;white-space:nowrap}
+.nav{border-top:1px solid var(--line)}.nav-inner{max-width:1450px;margin:auto;padding:0 18px;display:flex;gap:8px;overflow:auto;scrollbar-width:none}.nav-inner::-webkit-scrollbar{display:none}
+.nav button{white-space:nowrap;border:0;background:transparent;padding:9px 13px;color:var(--muted);font-size:13px;border-bottom:2px solid transparent}
+.nav button.active,.nav button:hover{color:var(--red2);border-bottom-color:var(--red2)}
+.container{max-width:1450px;margin:20px auto;padding:0 18px}
+.hero{border-radius:18px;overflow:hidden;background:linear-gradient(110deg,#242424e8,#a9001ddd),url("https://images.unsplash.com/photo-1504148455328-c376907d081c?auto=format&fit=crop&w=1600&q=85") center/cover;color:#fff;min-height:235px;display:flex;align-items:center;justify-content:space-between;padding:28px 36px;box-shadow:var(--shadow)}
+.hero-content{max-width:650px}.hero-kicker{font-size:12px;opacity:.85;margin-bottom:6px}
+.hero h1{font-size:32px;line-height:1.5;margin:0 0 7px;font-weight:900}.hero p{margin:0;color:#ffffffdf;font-size:14px}
+.hero-call{display:inline-flex;margin-top:18px;border-radius:10px;background:#fff;color:#bd0024;padding:9px 16px;font-weight:800;font-size:13px}
+.hero-side{text-align:center;background:#ffffff1a;border:1px solid #ffffff30;padding:16px 21px;border-radius:14px;min-width:190px}
+.hero-side strong{display:block;font-size:20px;direction:ltr}.hero-side span{font-size:11px;opacity:.85}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:12px;margin:26px 0 12px}
+.section-head h2{margin:0;font-size:21px;font-weight:900}.section-head p{margin:2px 0 0;color:var(--muted);font-size:12px}
+.count{font-size:12px;color:var(--muted);background:#fff;border:1px solid var(--line);border-radius:20px;padding:5px 11px;white-space:nowrap}
+.filters{display:flex;gap:8px;overflow:auto;padding:2px 0 12px;scrollbar-width:none}.filters::-webkit-scrollbar{display:none}
+.chip{flex:none;padding:7px 13px;border:1px solid var(--line);border-radius:25px;background:#fff;color:var(--muted);font-size:12px}
+.chip.active,.chip:hover{background:#fff0f2;border-color:var(--red);color:var(--red2)}
+.shelf{background:#fff;border:1px solid #e8e8e8;border-radius:16px;margin:14px 0 18px;padding:14px;box-shadow:0 3px 14px #00000008}
+.shelf-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px;padding-bottom:10px;border-bottom:1px solid #f0f0f0}
+.shelf-title{display:flex;align-items:center;gap:9px;font-weight:900;font-size:16px}
+.shelf-mark{width:7px;height:27px;border-radius:8px;background:var(--red2)}
+.shelf-count{font-size:11px;color:var(--muted);white-space:nowrap}
+.grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:11px}
+.card{min-width:0;background:#fff;border:1px solid #ededed;border-radius:12px;padding:10px;display:flex;flex-direction:column;transition:transform .18s,box-shadow .18s;min-height:300px}
+.card:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:#f3a0ad}
+.photo{height:145px;border-radius:9px;background:#f7f7f8;display:grid;place-items:center;overflow:hidden;position:relative;margin-bottom:9px}
+.photo img{width:100%;height:100%;object-fit:contain;display:block}.photo-fallback{display:none;color:#aaa;text-align:center;font-size:34px}
+.brand-tag{align-self:flex-start;border-radius:6px;background:#f4f5f7;color:#666;padding:2px 7px;font-size:10px;margin-bottom:5px}
+.product-name{font-weight:800;font-size:12px;line-height:1.8;min-height:44px;margin:0 0 3px}
+.model{font-size:10px;color:var(--muted);margin-bottom:5px}
+.card-bottom{margin-top:auto;border-top:1px solid #f0f0f0;padding-top:8px}
+.price{font-weight:900;font-size:13px;color:#242424}
+.price small{font-weight:500;font-size:10px;color:#777}
+.price-note{font-size:10px;color:#777}
+.price-source{font-size:9px;color:#999;margin-top:2px}
+.card-actions{display:flex;align-items:center;justify-content:space-between;gap:5px;margin-top:8px}
+.details-btn{border:0;border-radius:8px;background:#fff0f2;color:#c90024;padding:6px 9px;font-size:10px;font-weight:800}
+.call-small{border:0;border-radius:8px;background:#c90024;color:#fff;padding:6px 9px;font-size:10px;font-weight:800}
+.empty{display:none;text-align:center;background:#fff;border:1px dashed #ddd;padding:30px;border-radius:14px;color:var(--muted)}
+.footer{background:#fff;border-top:1px solid var(--line);margin-top:42px;padding:28px 18px 20px}
+.footer-inner{max-width:1450px;margin:auto;display:flex;justify-content:space-between;gap:20px}
+.footer h3{margin:0 0 5px}.footer p{margin:3px 0;color:var(--muted);font-size:12px}
+.copyright{max-width:1450px;margin:18px auto 0;border-top:1px solid #eee;padding-top:13px;text-align:center;color:#999;font-size:11px}
+.modal{position:fixed;inset:0;background:#0009;z-index:50;display:none;align-items:center;justify-content:center;padding:16px}
+.modal.open{display:flex}.modal-box{width:min(760px,100%);max-height:90vh;overflow:auto;background:#fff;border-radius:16px;padding:18px;position:relative}
+.modal-close{position:absolute;left:12px;top:10px;border:0;background:#f1f2f4;border-radius:50%;width:34px;height:34px;font-size:22px}
+.modal-content{display:grid;grid-template-columns: minmax(180px, .9fr) 1.1fr;gap:20px;padding-top:24px}
+.modal-image{height:250px;background:#f7f7f8;border-radius:12px;display:grid;place-items:center;overflow:hidden}
+.modal-image img{width:100%;height:100%;object-fit:contain}
+.modal-title{font-size:20px;margin:4px 0 8px}
+.modal-text{font-size:12px;line-height:2;color:#666}
+.modal-call{display:inline-flex;background:var(--red2);color:#fff;padding:9px 14px;border-radius:9px;font-weight:800;font-size:12px;margin-top:12px}
+@media(max-width:1050px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:760px){.header-main{grid-template-columns:1fr auto;gap:8px;padding:9px 11px}.brand{grid-column:1;grid-row:1}.brand-mark{width:38px;height:38px}.brand-name{font-size:18px}.search-wrap{grid-column:1/-1;grid-row:2}.call-btn{grid-column:2;grid-row:1;padding:0 10px;font-size:10px}.nav-inner{padding:0 10px}.container{padding:0 10px;margin:13px auto}.hero{padding:21px 17px;min-height:190px}.hero h1{font-size:23px}.hero p{font-size:12px;max-width:280px}.hero-side{display:none}.section-head{margin-top:20px}.section-head h2{font-size:17px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.shelf{padding:10px;margin:12px 0}.card{padding:8px;min-height:270px}.photo{height:125px}.product-name{font-size:11px;min-height:42px}.price{font-size:12px}.card-actions button{font-size:9px;padding:6px}.modal-content{grid-template-columns:1fr}.modal-image{height:190px}.footer-inner{display:block}.footer-inner>div+div{margin-top:15px}}
+</style>
+</head>
+<body>
+<div class="topline">مشاوره و ثبت سفارش تلفنی: <a href="tel:09128325010">09128325010</a></div>
+<header class="header">
+ <div class="header-main">
+  <a class="brand" href="#top" aria-label="ابزار مردانی"><span class="brand-mark">🛠️</span><span><span class="brand-name">ابزار مردانی</span><span class="brand-sub">فروشگاه تخصصی ابزارآلات</span></span></a>
+  <label class="search-wrap"><span class="search-icon">⌕</span><input id="searchInput" type="search" placeholder="جست‌وجوی نام ابزار، مدل یا برند…" autocomplete="off"></label>
+  <a class="call-btn" href="tel:09128325010">☎ تماس با ما</a>
+ </div>
+ <nav class="nav"><div class="nav-inner" id="brandNav"><button class="active" data-brand="all">همه برندها</button><button data-brand="رونیکس">رونیکس</button><button data-brand="نووا">نووا</button><button data-brand="آروا">آروا</button><button data-brand="ایران پتک">ایران پتک</button></div></nav>
+</header>
+<main class="container" id="top">
+ <section class="hero"><div class="hero-content"><div class="hero-kicker">انتخاب مطمئن برای کارگاه و پروژه</div><h1>ابزار مردانی</h1><p>اینجا قدرت دست کسیه که بلد باشه؛ ابزار مناسب برای کارهای دقیق و سنگین.</p><a class="hero-call" href="#productsHeading">مشاهده ۳۰۰ محصول</a></div><div class="hero-side"><strong>09128325010</strong><span>مشاوره و ثبت سفارش تلفنی</span></div></section>
+ <section aria-labelledby="productsHeading">
+  <div class="section-head"><div><h2 id="productsHeading">محصولات ابزار مردانی</h2><p>۳۰ دسته‌بندی، هر دسته ۱۰ محصول؛ برای دیدن جزئیات روی محصول بزنید.</p></div><span class="count" id="countLabel">۳۰۰ محصول</span></div>
+  <div class="filters" id="categoryFilters"><button class="chip active" data-category="all">همه دسته‌ها</button></div>
+  <div id="shelves"></div>
+  <div class="empty" id="emptyState"><b>محصولی پیدا نشد</b><br><span>عبارت جست‌وجو یا فیلتر انتخابی را تغییر دهید.</span></div>
+ </section>
+</main>
+<footer class="footer"><div class="footer-inner"><div><h3>ابزار مردانی</h3><p>فروشگاه تخصصی ابزارآلات</p><p>برای دریافت قیمت و موجودی به‌روز با فروشگاه تماس بگیرید.</p></div><div><strong>ارتباط با فروشگاه</strong><p>تلفن: <a href="tel:09128325010">09128325010</a></p></div></div><div class="copyright">تمام حقوق برای ابزار مردانی محفوظ است.</div></footer>
+<div class="modal" id="productModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="modal-box"><button class="modal-close" id="modalClose" aria-label="بستن">×</button><div class="modal-content" id="modalContent"></div></div></div>
+<script src="additionalProducts.js"></script>
+<script>
+(()=>{
+'use strict';
+const PHONE='09128325010';
+const allProducts=(typeof additionalProducts!=='undefined'&&Array.isArray(additionalProducts))?additionalProducts:[];
+const $=id=>document.getElementById(id);
+const searchInput=$('searchInput'),shelves=$('shelves'),categoryFilters=$('categoryFilters'),countLabel=$('countLabel'),emptyState=$('emptyState'),modal=$('productModal'),modalContent=$('modalContent');
+let activeBrand='all',activeCategory='all';
+const esc=v=>String(v??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+const money=v=>Number(v).toLocaleString('fa-IR');
+const safeUrl=v=>{try{const u=new URL(String(v||''));return ['http:','https:'].includes(u.protocol)?u.href:''}catch{return ''}};
+const categories=[...new Set(allProducts.map(p=>p.category).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'fa'));
+categories.forEach(category=>{const b=document.createElement('button');b.className='chip';b.dataset.category=category;b.textContent=category;categoryFilters.appendChild(b)});
+function cardFor(p){
+ const card=document.createElement('article');card.className='card';
+ const image=safeUrl(p.image);
+ const priceHtml=`<div class="price">تماس بگیرید</div><div class="price-source">برای اطلاع از قیمت روز</div>`;
+ card.innerHTML=`<div class="photo">${image?`<img src="${esc(image)}" alt="${esc(p.name||'تصویر محصول')}" loading="lazy" referrerpolicy="no-referrer">`:''}<div class="photo-fallback" style="${image?'':'display:block'}">🛠️</div></div><span class="brand-tag">${esc(p.brand||'سایر برندها')}</span><h3 class="product-name">${esc(p.name||'نام محصول')}</h3><div class="model">${p.model?`مدل: ${esc(p.model)}`:'&nbsp;'}</div><div class="card-bottom">${priceHtml}<div class="card-actions"><button class="details-btn" type="button">جزئیات</button><a class="call-small" href="tel:${PHONE}">خرید</a></div></div>`;
+ const img=card.querySelector('img');if(img)img.addEventListener('error',()=>{img.remove();card.querySelector('.photo-fallback').style.display='block'},{once:true});
+ card.querySelector('.details-btn').addEventListener('click',()=>openProduct(p));
+ return card;
+}
+function render(){
+ const term=searchInput.value.trim().toLocaleLowerCase('fa');
+ const filtered=allProducts.filter(p=>{
+  const brandOk=activeBrand==='all'||p.brand===activeBrand;
+  const categoryOk=activeCategory==='all'||p.category===activeCategory;
+  const hay=[p.name,p.model,p.brand,p.category,p.specs].join(' ').toLocaleLowerCase('fa');
+  return brandOk&&categoryOk&&(!term||hay.includes(term));
+ });
+ countLabel.textContent=`${filtered.length.toLocaleString('fa-IR')} محصول`;
+ shelves.innerHTML='';
+ const grouped=new Map();
+ filtered.forEach(p=>{const id=p.shelfId||1;if(!grouped.has(id))grouped.set(id,{title:p.shelfTitle||'محصولات ابزار مردانی',items:[]});grouped.get(id).items.push(p)});
+ grouped.forEach(group=>{
+  const section=document.createElement('section');section.className='shelf';
+  section.innerHTML=`<div class="shelf-head"><div class="shelf-title"><span class="shelf-mark"></span>${esc(group.title)}</div><span class="shelf-count">${group.items.length.toLocaleString('fa-IR')} کالا</span></div><div class="grid"></div>`;
+  const grid=section.querySelector('.grid');group.items.forEach(p=>grid.appendChild(cardFor(p)));shelves.appendChild(section);
+ });
+ emptyState.style.display=filtered.length?'none':'block';
+}
+function openProduct(p){
+ const image=safeUrl(p.image);
+ const price='<b>قیمت:</b> تماس بگیرید.';
+ const source=p.priceSource?safeUrl(p.priceSource):'';
+ modalContent.innerHTML=`<div class="modal-image">${image?`<img src="${esc(image)}" alt="${esc(p.name||'تصویر محصول')}" referrerpolicy="no-referrer">`:'<span style="font-size:42px">🛠️</span>'}</div><div><span class="brand-tag">${esc(p.brand||'سایر برندها')}</span><h2 class="modal-title" id="modalTitle">${esc(p.name||'نام محصول')}</h2><div class="modal-text">${p.model?`<b>مدل:</b> ${esc(p.model)}<br>`:''}${p.category?`<b>دسته‌بندی:</b> ${esc(p.category)}<br>`:''}${p.specs?`<b>مشخصات:</b> ${esc(p.specs)}<br>`:''}${price}<br><b>موجودی:</b> استعلام تلفنی</div><a class="modal-call" href="tel:${PHONE}">خرید تلفنی: 09128325010</a></div>`;
+ modal.classList.add('open');document.body.style.overflow='hidden';
+}
+function closeModal(){modal.classList.remove('open');document.body.style.overflow=''}
+$('modalClose').addEventListener('click',closeModal);modal.addEventListener('click',e=>{if(e.target===modal)closeModal()});document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
+searchInput.addEventListener('input',render);
+$('brandNav').addEventListener('click',e=>{const b=e.target.closest('button[data-brand]');if(!b)return;activeBrand=b.dataset.brand;document.querySelectorAll('#brandNav button').forEach(x=>x.classList.toggle('active',x===b));render()});
+categoryFilters.addEventListener('click',e=>{const b=e.target.closest('button[data-category]');if(!b)return;activeCategory=b.dataset.category;categoryFilters.querySelectorAll('button').forEach(x=>x.classList.toggle('active',x===b));render()});
+if(allProducts.length!==300){countLabel.textContent=`${allProducts.length.toLocaleString('fa-IR')} محصول بارگذاری شد`;}
+render();
+})();
+</script>
+</body>
+</html>
